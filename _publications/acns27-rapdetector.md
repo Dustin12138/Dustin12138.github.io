@@ -4,8 +4,8 @@ collection: publications
 category: conferences
 permalink: /publication/acns27-rapdetector
 excerpt: 
-date: 2026-06-28
-venue: 'ACNS 2027'
+date: 2027-06-28
+venue: 'ACNS'
 slidesurl: ''
 paperurl: ''
 bibtexurl: ''
